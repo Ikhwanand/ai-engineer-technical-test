@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Layanan Utama - PIS</title>
+    <style>
+        :root {
+            --primary-blue: #1a6eb5;
+            --dark-blue: #0b3d6b;
+            --light-blue: #e6f3ff;
+            --icon-blue: #6ab2e8;
+            --text-color: #333;
+            --bg-color: #f4f8fb;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            background-image: 
+                radial-gradient(circle at 10% 20%, rgba(106, 178, 232, 0.1) 0%, transparent 20%),
+                radial-gradient(circle at 90% 80%, rgba(26, 110, 181, 0.1) 0%, transparent 20%);
+            color: var(--text-color);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+        }
+
+        /* Header Section */
+        header {
+            width: 100%;
+            max-width: 1200px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 50px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid rgba(26, 110, 181, 0.1);
+        }
+
+        h1 {
+            color: var(--primary-blue);
+            font-size: 2.5rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo svg {
+            height: 50px;
+            width: auto;
+            fill: var(--primary-blue);
+        }
+
+        .logo-text {
+            font-weight: bold;
+            color: var(--primary-blue);
+            font-size: 1.2rem;
+            line-height: 1.2;
+        }
+        
+        .logo-sub {
+            font-size: 0.6rem;
+            color: #666;
+            display: block;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Main Content Grid */
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+            max-width: 1200px;
+            width: 100%;
+        }
+
+        /* Card Styles */
+        .card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+            flex: 1;
+            min-width: 300px;
+            max-width: 380px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-header {
+            background-color: var(--dark-blue);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .card-body {
+            padding: 30px 25px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .icon-container {
+            margin-bottom: 25px;
+            color: var(--icon-blue);
+        }
+
+        .icon-container svg {
+            width: 80px;
+            height: 80px;
+            stroke-width: 1.5;
+            fill: none;
+            stroke: currentColor;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .card-text {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #444;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8rem;
+                text-align: center;
+            }
+            
+            header {
+                flex-direction: column;
+                gap: 20px;
+                text-align: center;
+            }
+
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .card {
+                width: 100%;
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Portofolio Layanan Utama</h1>
+        <div class="logo">
+            <!-- Approximated Logo SVG based on visual -->
+            <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                <path d="M20,50 Q20,20 50,20 T80,50" stroke="#1a6eb5" stroke-width="8" fill="none" />
+                <circle cx="35" cy="50" r="5" fill="#1a6eb5"/>
+                <path d="M50,80 Q80,80 80,50" stroke="#1a6eb5" stroke-width="8" fill="none" />
+                <circle cx="65" cy="50" r="5" fill="#1a6eb5"/>
+            </svg>
+            <div>
+                <div class="logo-text">pis</div>
+                <span class="logo-sub">profile image studio</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Card 1: Talent Development -->
+        <article class="card">
+            <div class="card-header">
+                Talent Development
+            </div>
+            <div class="card-body">
+                <div class="icon-container">
+                    <!-- Target/Arrow Icon -->
+                    <svg viewBox="0 0 24 24">
+                        <circle cx="12" cy="12" r="9" />
+                        <circle cx="12" cy="12" r="5" />
+                        <circle cx="12" cy="12" r="2" />
+                        <path d="M12 15 L12 3 M12 3 L8 7 M12 3 L16 7" />
+                    </svg>
+                </div>
+                <p class="card-text">
+                    Program SEAL, Talenesia, dan Magang Hub Kemnaker untuk pengembangan digital.
+                </p>
+            </div>
+        </article>
+
+        <!-- Card 2: Cyber Security -->
+        <article class="card">
+            <div class="card-header">
+                Cyber Security
+            </div>
+            <div class="card-body">
+                <div class="icon-container">
+                    <!-- Shield/Lock Icon -->
+                    <svg viewBox="0 0 24 24">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        <rect x="9" y="13" width="6" height="8" rx="1" />
+                        <path d="M12 13v-2a2 2 0 0 1 2-2" />
+                    </svg>
+                </div>
+                <p class="card-text">
+                    Penetration Testing, Security Operation Center, dan Digital Forensics.
+                </p>
+            </div>
+        </article>
+
+        <!-- Card 3: Cloud Computing -->
+        <article class="card">
+            <div class="card-header">
+                Cloud Computing
+            </div>
+            <div class="card-body">
+                <div class="icon-container">
+                    <!-- Cloud/Network Icon -->
+                    <svg viewBox="0 0 24 24">
+                        <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" />
+                        <path d="M12 12v6" />
+                        <path d="M12 12l-3 3" />
+                        <path d="M12 12l3 3" />
+                        <circle cx="12" cy="20" r="2" />
+                        <circle cx="9" cy="15" r="2" />
+                        <circle cx="15" cy="15" r="2" />
+                    </svg>
+                </div>
+                <p class="card-text">
+                    Solusi end-to-end transformasi digital untuk berbagai sektor industri.
+                </p>
+            </div>
+        </article>
+    </main>
+
+</body>
+</html>
